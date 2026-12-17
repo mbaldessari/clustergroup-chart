@@ -20,6 +20,8 @@ Default always defined top-level variables for helm charts
   value: "{{ $.Values.global.clusterVersion }}"
 - name: global.clusterPlatform
   value: "{{ $.Values.global.clusterPlatform }}"
+- name: global.clusterRegion
+  value: "{{ $.Values.global.clusterRegion }}"
 - name: global.hubClusterDomain
   value: {{ $.Values.global.hubClusterDomain }}
 - name: global.multiSourceSupport
