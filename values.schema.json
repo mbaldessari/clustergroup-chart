@@ -169,6 +169,11 @@
           "readOnly": true,
           "description": "The FQDN domain of the cluster without the 'apps.' component. For example: mcg-hub.blueprints.rhecoeng.com. Gets set automatically by the framework"
         },
+        "clusterRegion": {
+          "type": "string",
+          "readOnly": true,
+          "description": "The cloud region of the cluster (e.g. us-east-1 for AWS, us-central1 for GCP). Gets set automatically by the framework"
+        },
         "localClusterDomain": {
           "type": "string",
           "readOnly": true,
